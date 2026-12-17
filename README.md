@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/thefaridkhan/DSA-Questions-/tree/master/0053-maximum-subarray) |
 | [0073-set-matrix-zeroes](https://github.com/thefaridkhan/DSA-Questions-/tree/master/0073-set-matrix-zeroes) |
 | [0075-sort-colors](https://github.com/thefaridkhan/DSA-Questions-/tree/master/0075-sort-colors) |
+| [0078-subsets](https://github.com/thefaridkhan/DSA-Questions-/tree/master/0078-subsets) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/thefaridkhan/DSA-Questions-/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/thefaridkhan/DSA-Questions-/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/thefaridkhan/DSA-Questions-/tree/master/0153-find-minimum-in-rotated-sorted-array) |
@@ -89,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/thefaridkhan/DSA-Questions-/tree/master/0078-subsets) |
 | [0268-missing-number](https://github.com/thefaridkhan/DSA-Questions-/tree/master/0268-missing-number) |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/thefaridkhan/DSA-Questions-/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 ## Divide and Conquer
@@ -138,6 +140,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/thefaridkhan/DSA-Questions-/tree/master/0022-generate-parentheses) |
 | [0039-combination-sum](https://github.com/thefaridkhan/DSA-Questions-/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/thefaridkhan/DSA-Questions-/tree/master/0040-combination-sum-ii) |
+| [0078-subsets](https://github.com/thefaridkhan/DSA-Questions-/tree/master/0078-subsets) |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/thefaridkhan/DSA-Questions-/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 ## Bracket Sequences
 |  |
