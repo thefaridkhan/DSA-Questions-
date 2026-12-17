@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/thefaridkhan/DSA-Questions-/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0189-rotate-array](https://github.com/thefaridkhan/DSA-Questions-/tree/master/0189-rotate-array) |
 | [0209-minimum-size-subarray-sum](https://github.com/thefaridkhan/DSA-Questions-/tree/master/0209-minimum-size-subarray-sum) |
+| [0216-combination-sum-iii](https://github.com/thefaridkhan/DSA-Questions-/tree/master/0216-combination-sum-iii) |
 | [0268-missing-number](https://github.com/thefaridkhan/DSA-Questions-/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/thefaridkhan/DSA-Questions-/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/thefaridkhan/DSA-Questions-/tree/master/0485-max-consecutive-ones) |
@@ -141,6 +142,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0039-combination-sum](https://github.com/thefaridkhan/DSA-Questions-/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/thefaridkhan/DSA-Questions-/tree/master/0040-combination-sum-ii) |
 | [0078-subsets](https://github.com/thefaridkhan/DSA-Questions-/tree/master/0078-subsets) |
+| [0216-combination-sum-iii](https://github.com/thefaridkhan/DSA-Questions-/tree/master/0216-combination-sum-iii) |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/thefaridkhan/DSA-Questions-/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 ## Bracket Sequences
 |  |
