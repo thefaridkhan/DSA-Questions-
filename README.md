@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/thefaridkhan/DSA-Questions-/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0033-search-in-rotated-sorted-array](https://github.com/thefaridkhan/DSA-Questions-/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/thefaridkhan/DSA-Questions-/tree/master/0035-search-insert-position) |
+| [0039-combination-sum](https://github.com/thefaridkhan/DSA-Questions-/tree/master/0039-combination-sum) |
 | [0048-rotate-image](https://github.com/thefaridkhan/DSA-Questions-/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/thefaridkhan/DSA-Questions-/tree/master/0053-maximum-subarray) |
 | [0073-set-matrix-zeroes](https://github.com/thefaridkhan/DSA-Questions-/tree/master/0073-set-matrix-zeroes) |
@@ -134,6 +135,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/thefaridkhan/DSA-Questions-/tree/master/0022-generate-parentheses) |
+| [0039-combination-sum](https://github.com/thefaridkhan/DSA-Questions-/tree/master/0039-combination-sum) |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/thefaridkhan/DSA-Questions-/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 ## Bracket Sequences
 |  |
