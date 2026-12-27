@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/thefaridkhan/DSA-Questions-/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/thefaridkhan/DSA-Questions-/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/thefaridkhan/DSA-Questions-/tree/master/0485-max-consecutive-ones) |
+| [0503-next-greater-element-ii](https://github.com/thefaridkhan/DSA-Questions-/tree/master/0503-next-greater-element-ii) |
 | [0977-squares-of-a-sorted-array](https://github.com/thefaridkhan/DSA-Questions-/tree/master/0977-squares-of-a-sorted-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/thefaridkhan/DSA-Questions-/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/thefaridkhan/DSA-Questions-/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
@@ -154,4 +155,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/thefaridkhan/DSA-Questions-/tree/master/0020-valid-parentheses) |
+| [0503-next-greater-element-ii](https://github.com/thefaridkhan/DSA-Questions-/tree/master/0503-next-greater-element-ii) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0503-next-greater-element-ii](https://github.com/thefaridkhan/DSA-Questions-/tree/master/0503-next-greater-element-ii) |
 <!---LeetCode Topics End-->
