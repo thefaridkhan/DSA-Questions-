@@ -60,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/thefaridkhan/DSA-Questions-/tree/master/0001-two-sum) |
+| [0003-longest-substring-without-repeating-characters](https://github.com/thefaridkhan/DSA-Questions-/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0073-set-matrix-zeroes](https://github.com/thefaridkhan/DSA-Questions-/tree/master/0073-set-matrix-zeroes) |
 | [0141-linked-list-cycle](https://github.com/thefaridkhan/DSA-Questions-/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/thefaridkhan/DSA-Questions-/tree/master/0142-linked-list-cycle-ii) |
@@ -68,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sliding Window
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/thefaridkhan/DSA-Questions-/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0209-minimum-size-subarray-sum](https://github.com/thefaridkhan/DSA-Questions-/tree/master/0209-minimum-size-subarray-sum) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/thefaridkhan/DSA-Questions-/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 ## Binary Search
@@ -134,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/thefaridkhan/DSA-Questions-/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0020-valid-parentheses](https://github.com/thefaridkhan/DSA-Questions-/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/thefaridkhan/DSA-Questions-/tree/master/0022-generate-parentheses) |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/thefaridkhan/DSA-Questions-/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
