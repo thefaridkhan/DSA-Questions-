@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0455-assign-cookies](https://github.com/thefaridkhan/DSA-Questions-/tree/master/0455-assign-cookies) |
 | [0485-max-consecutive-ones](https://github.com/thefaridkhan/DSA-Questions-/tree/master/0485-max-consecutive-ones) |
 | [0503-next-greater-element-ii](https://github.com/thefaridkhan/DSA-Questions-/tree/master/0503-next-greater-element-ii) |
+| [0860-lemonade-change](https://github.com/thefaridkhan/DSA-Questions-/tree/master/0860-lemonade-change) |
 | [0977-squares-of-a-sorted-array](https://github.com/thefaridkhan/DSA-Questions-/tree/master/0977-squares-of-a-sorted-array) |
 | [1004-max-consecutive-ones-iii](https://github.com/thefaridkhan/DSA-Questions-/tree/master/1004-max-consecutive-ones-iii) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/thefaridkhan/DSA-Questions-/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
@@ -177,6 +178,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0455-assign-cookies](https://github.com/thefaridkhan/DSA-Questions-/tree/master/0455-assign-cookies) |
+| [0860-lemonade-change](https://github.com/thefaridkhan/DSA-Questions-/tree/master/0860-lemonade-change) |
 ## Quicksort
 |  |
 | ------- |
