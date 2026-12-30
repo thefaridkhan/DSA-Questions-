@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0216-combination-sum-iii](https://github.com/thefaridkhan/DSA-Questions-/tree/master/0216-combination-sum-iii) |
 | [0268-missing-number](https://github.com/thefaridkhan/DSA-Questions-/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/thefaridkhan/DSA-Questions-/tree/master/0283-move-zeroes) |
+| [0455-assign-cookies](https://github.com/thefaridkhan/DSA-Questions-/tree/master/0455-assign-cookies) |
 | [0485-max-consecutive-ones](https://github.com/thefaridkhan/DSA-Questions-/tree/master/0485-max-consecutive-ones) |
 | [0503-next-greater-element-ii](https://github.com/thefaridkhan/DSA-Questions-/tree/master/0503-next-greater-element-ii) |
 | [0977-squares-of-a-sorted-array](https://github.com/thefaridkhan/DSA-Questions-/tree/master/0977-squares-of-a-sorted-array) |
@@ -46,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0142-linked-list-cycle-ii](https://github.com/thefaridkhan/DSA-Questions-/tree/master/0142-linked-list-cycle-ii) |
 | [0189-rotate-array](https://github.com/thefaridkhan/DSA-Questions-/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/thefaridkhan/DSA-Questions-/tree/master/0283-move-zeroes) |
+| [0455-assign-cookies](https://github.com/thefaridkhan/DSA-Questions-/tree/master/0455-assign-cookies) |
 | [0876-middle-of-the-linked-list](https://github.com/thefaridkhan/DSA-Questions-/tree/master/0876-middle-of-the-linked-list) |
 | [0977-squares-of-a-sorted-array](https://github.com/thefaridkhan/DSA-Questions-/tree/master/0977-squares-of-a-sorted-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/thefaridkhan/DSA-Questions-/tree/master/2149-rearrange-array-elements-by-sign) |
@@ -57,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0018-4sum](https://github.com/thefaridkhan/DSA-Questions-/tree/master/0018-4sum) |
 | [0075-sort-colors](https://github.com/thefaridkhan/DSA-Questions-/tree/master/0075-sort-colors) |
 | [0268-missing-number](https://github.com/thefaridkhan/DSA-Questions-/tree/master/0268-missing-number) |
+| [0455-assign-cookies](https://github.com/thefaridkhan/DSA-Questions-/tree/master/0455-assign-cookies) |
 | [0977-squares-of-a-sorted-array](https://github.com/thefaridkhan/DSA-Questions-/tree/master/0977-squares-of-a-sorted-array) |
 ## Hash Table
 |  |
@@ -170,4 +173,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0503-next-greater-element-ii](https://github.com/thefaridkhan/DSA-Questions-/tree/master/0503-next-greater-element-ii) |
+## Greedy
+|  |
+| ------- |
+| [0455-assign-cookies](https://github.com/thefaridkhan/DSA-Questions-/tree/master/0455-assign-cookies) |
+## Quicksort
+|  |
+| ------- |
+| [0455-assign-cookies](https://github.com/thefaridkhan/DSA-Questions-/tree/master/0455-assign-cookies) |
 <!---LeetCode Topics End-->
