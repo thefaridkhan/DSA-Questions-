@@ -120,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/thefaridkhan/DSA-Questions-/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/thefaridkhan/DSA-Questions-/tree/master/0055-jump-game) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/thefaridkhan/DSA-Questions-/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0124-binary-tree-maximum-path-sum](https://github.com/thefaridkhan/DSA-Questions-/tree/master/0124-binary-tree-maximum-path-sum) |
 ## Simulation
 |  |
 | ------- |
@@ -191,12 +192,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/thefaridkhan/DSA-Questions-/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0110-balanced-binary-tree](https://github.com/thefaridkhan/DSA-Questions-/tree/master/0110-balanced-binary-tree) |
+| [0124-binary-tree-maximum-path-sum](https://github.com/thefaridkhan/DSA-Questions-/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0543-diameter-of-binary-tree](https://github.com/thefaridkhan/DSA-Questions-/tree/master/0543-diameter-of-binary-tree) |
 ## Depth-First Search
 |  |
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/thefaridkhan/DSA-Questions-/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0110-balanced-binary-tree](https://github.com/thefaridkhan/DSA-Questions-/tree/master/0110-balanced-binary-tree) |
+| [0124-binary-tree-maximum-path-sum](https://github.com/thefaridkhan/DSA-Questions-/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0543-diameter-of-binary-tree](https://github.com/thefaridkhan/DSA-Questions-/tree/master/0543-diameter-of-binary-tree) |
 ## Breadth-First Search
 |  |
@@ -207,9 +210,11 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/thefaridkhan/DSA-Questions-/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0110-balanced-binary-tree](https://github.com/thefaridkhan/DSA-Questions-/tree/master/0110-balanced-binary-tree) |
+| [0124-binary-tree-maximum-path-sum](https://github.com/thefaridkhan/DSA-Questions-/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0543-diameter-of-binary-tree](https://github.com/thefaridkhan/DSA-Questions-/tree/master/0543-diameter-of-binary-tree) |
 ## DP on Trees
 |  |
 | ------- |
+| [0124-binary-tree-maximum-path-sum](https://github.com/thefaridkhan/DSA-Questions-/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0543-diameter-of-binary-tree](https://github.com/thefaridkhan/DSA-Questions-/tree/master/0543-diameter-of-binary-tree) |
 <!---LeetCode Topics End-->
